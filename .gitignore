@@ -17,3 +17,5 @@ serving_dir
 *.parquet
 *.csv
 *.duckdb
+config.bat
+node_modules
